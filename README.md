@@ -1,5 +1,10 @@
 # teemo-tween
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dominikbiskupovic/teemo-tween/main/.github/images/teemo-banner-dark.gif">
+  <img alt="The teemo-tween name animated by its own presets: a line of code types out, then the letters punch, wiggle, hop, pop and take a hit" src="https://raw.githubusercontent.com/dominikbiskupovic/teemo-tween/main/.github/images/teemo-banner-light.gif">
+</picture>
+
 **Game feel for the web in one line.** Tweens, sequences and juicy presets (punch, shake, pop, count-up, impact) for browser games. Runs on the browser's own [Web Animations API](https://developer.mozilla.org/docs/Web/API/Web_Animations_API), so motion can play on the GPU. Zero dependencies, about 7.5 kB, typed, tested in Chromium, Safari's WebKit and Firefox, and polite to players who prefer less motion.
 
 **[▶ Live demo: every tween and preset, with its code](https://dominikbiskupovic.github.io/teemo-tween/)** · [API reference](https://dominikbiskupovic.github.io/teemo-tween/api/)
